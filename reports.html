@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Security Reports | Deepak Singh</title>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com">
+    <!-- Link to Common CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="all-cert-page">
+        <!-- Header -->
+        <header class="cert-header">
+            <a href="index.html#reports" class="back-link">
+                <i class="fa-solid fa-arrow-left"></i> Back to Home
+            </a>
+            <h1 class="cert-page-title">Report <span>Vault</span></h1>
+        </header>
+
+        <!-- Centered Grid with All 8 Reports -->
+        <div class="certificates-container">
+            
+            <!-- 1: Summary -->
+            <div class="certificate-card">
+                <div class="certificate-icon"><i class="fa-solid fa-file-contract"></i></div>
+                <div class="certificate-info">
+                    <h3>Executive Summary</h3>
+                    <p>Overall security posture and risk assessment summary.</p>
+                    <button class="cert-btn" onclick="openModal(this)" data-title="Executive Summary" data-img="img1.png" data-desc="Detailed risk analysis and security posture overview.">Read Report</button>
+                </div>
+            </div>
+
+            <!-- 2: Tools -->
+            <div class="certificate-card">
+                <div class="certificate-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                <div class="certificate-info">
+                    <h3>Tools Used</h3>
+                    <p>Analysis using Wireshark, Nmap, and Snort.</p>
+                    <button class="cert-btn" onclick="openModal(this)" data-title="Tools Analysis" data-img="img2.png" data-desc="Technical breakdown of tools used during the audit.">Read Report</button>
+                </div>
+            </div>
+
+            <!-- 3: Network Scan -->
+            <div class="certificate-card">
+                <div class="certificate-icon"><i class="fa-solid fa-network-wired"></i></div>
+                <div class="certificate-info">
+                    <h3>Network Scan</h3>
+                    <p>Internal network vulnerability assessment results.</p>
+                    <button class="cert-btn" onclick="openModal(this)" data-title="Network Scan Results" data-img="img3.png" data-desc="Findings from internal vulnerability scanning.">Read Report</button>
+                </div>
+            </div>
+
+            <!-- 4: Web Security -->
+            <div class="certificate-card">
+                <div class="certificate-icon"><i class="fa-solid fa-globe"></i></div>
+                <div class="certificate-info">
+                    <h3>Web Security</h3>
+                    <p>Testing for SQLi, XSS, and Broken Auth.</p>
+                    <button class="cert-btn" onclick="openModal(this)" data-title="Web Pentesting Report" data-img="img4.png" data-desc="Vulnerability assessment of web applications.">Read Report</button>
+                </div>
+            </div>
+
+            <!-- 5: Findings -->
+            <div class="certificate-card">
+                <div class="certificate-icon"><i class="fa-solid fa-bug"></i></div>
+                <div class="certificate-info">
+                    <h3>Key Findings</h3>
+                    <p>Critical vulnerabilities detected during audit.</p>
+                    <button class="cert-btn" onclick="openModal(this)" data-title="Critical Findings" data-img="img5.png" data-desc="List of critical bugs and security gaps discovered.">Read Report</button>
+                </div>
+            </div>
+
+            <!-- 6: Cloud Audit -->
+            <div class="certificate-card">
+                <div class="certificate-icon"><i class="fa-solid fa-server"></i></div>
+                <div class="certificate-info">
+                    <h3>Cloud Audit</h3>
+                    <p>Security check for AWS/Azure environments.</p>
+                    <button class="cert-btn" onclick="openModal(this)" data-title="Cloud Security Audit" data-img="img6.png" data-desc="AWS/Azure security misconfigurations and IAM roles audit.">Read Report</button>
+                </div>
+            </div>
+
+            <!-- 7: Compliance -->
+            <div class="certificate-card">
+                <div class="certificate-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+                <div class="certificate-info">
+                    <h3>Compliance</h3>
+                    <p>ISO 27001 and GDPR checklist review.</p>
+                    <button class="cert-btn" onclick="openModal(this)" data-title="Regulatory Compliance" data-img="img7.png" data-desc="Checklist review for ISO 27001 and GDPR standards.">Read Report</button>
+                </div>
+            </div>
+
+            <!-- 8: Recommendations -->
+            <div class="certificate-card">
+                <div class="certificate-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <div class="certificate-info">
+                    <h3>Recommendations</h3>
+                    <p>Mitigation steps for all found loopholes.</p>
+                    <button class="cert-btn" onclick="openModal(this)" data-title="Remediation Guide" data-img="img8.png" data-desc="Step-by-step mitigation and fixing guide for vulnerabilities.">Read Report</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Common JS for Modal -->
+    <script src="all-certificates.js"></script>
+</body>
+</html>

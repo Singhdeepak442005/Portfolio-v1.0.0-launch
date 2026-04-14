@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Certificates | Deepak Singh</title>
+    
+    <!-- External Links -->
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Link to your external CSS -->
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="cert-style.css">
+</head>
+<body>
+
+    <div class="all-cert-page">
+        <!-- Navigation Header -->
+        <header class="cert-header">
+            <a href="index.html#certificates" class="back-link">
+                <i class="fa-solid fa-arrow-left"></i> Back to Portfolio
+            </a>
+            <h1 class="cert-page-title">Full <span>Vault</span></h1>
+        </header>
+
+        <!-- Full Grid with 11 Certificates -->
+        <div class="certificates-container">
+            
+            <!-- 1: CCSC -->
+            <div class="certificate-card">
+                <div class="certificate-icon"><i class="fa-solid fa-award"></i></div>
+                <div class="certificate-info">
+                    <h3>CCSC Certificate</h3>
+                    <button class="cert-btn" onclick="openModal(this)" 
+                        data-title="Cybersecurity Career Starter Certification"
+                        data-img="images/certificate/1Cybersecurity Career Starter Certification (CCSC).png"
+                        data-desc="Mastered cybersecurity fundamentals and essential defense strategies.">View Details</button>
+                </div>
+            </div>
+
+            <!-- 2: Endpoint Security -->
+            <div class="certificate-card">
+                <div class="certificate-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <div class="certificate-info">
+                    <h3>Endpoint Security</h3>
+                    <button class="cert-btn" onclick="openModal(this)" 
+                        data-title="Endpoint Security" data-img="images/certificate/2Endpoint_Security.png"
+                        data-desc="Learned to protect network endpoints and secure devices.">View Details</button>
+                </div>
+            </div>
+
+            <!-- 3: Parul Hackathon -->
+            <div class="certificate-card">
+                <div class="certificate-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                <div class="certificate-info">
+                    <h3>Parul Hackathon</h3>
+                    <button class="cert-btn" onclick="openModal(this)" 
+                        data-title="Hackathon Participation" data-img="images/certificate/3Hackathon.png"
+                        data-desc="Developed innovative solutions under pressure.">View Details</button>
+                </div>
+            </div>
+
+            <!-- 4: TryHackMe -->
+            <div class="certificate-card">
+                <div class="certificate-icon"><i class="fa-solid fa-bug"></i></div>
+                <div class="certificate-info">
+                    <h3>TryHackMe</h3>
+                    <button class="cert-btn" onclick="openModal(this)" 
+                        data-title="TryHackMe Learning Path" data-img="images/certificate/4TryHackMe.png"
+                        data-desc="Completed labs on web hacking and network security.">View Details</button>
+                </div>
+            </div>
+
+            <!-- 5: Ethical Hacking -->
+            <div class="certificate-card">
+                <div class="certificate-icon"><i class="fa-solid fa-user-secret"></i></div>
+                <div class="certificate-info">
+                    <h3>Ethical Hacking</h3>
+                    <button class="cert-btn" onclick="openModal(this)" 
+                        data-title="Ethical Hacking Essentials" data-img="images/certificate/5Ethical_Hacking.png"
+                        data-desc="Mastered core phases of ethical hacking.">View Details</button>
+                </div>
+            </div>
+
+            <!-- 6: NMAP Mastery -->
+            <div class="certificate-card">
+                <div class="certificate-icon"><i class="fa-solid fa-network-wired"></i></div>
+                <div class="certificate-info">
+                    <h3>NMAP Mastery</h3>
+                    <button class="cert-btn" onclick="openModal(this)" 
+                        data-title="NMAP Mastery" data-img="images/certificate/6NMAP Mastery.png"
+                        data-desc="Specialized in network discovery using Nmap.">View Details</button>
+                </div>
+            </div>
+
+            <!-- 7: Web Security -->
+            <div class="certificate-card">
+                <div class="certificate-icon"><i class="fa-solid fa-globe"></i></div>
+                <div class="certificate-info">
+                    <h3>Web Security</h3>
+                    <button class="cert-btn" onclick="openModal(this)" 
+                        data-title="Web Hacking for Beginners" data-img="images/certificate/7Web_Hacking.jpeg"
+                        data-desc="Explored SQL Injection and XSS vulnerabilities.">View Details</button>
+                </div>
+            </div>
+
+            <!-- 8: Web Pentesting -->
+            <div class="certificate-card">
+                <div class="certificate-icon"><i class="fa-solid fa-terminal"></i></div>
+                <div class="certificate-info">
+                    <h3>Web Pentesting</h3>
+                    <button class="cert-btn" onclick="openModal(this)" 
+                        data-title="Web Hack for Ethical Hacking" data-img="images/certificate/8WebHack.jpeg"
+                        data-desc="Focused on advanced penetration testing methodologies.">View Details</button>
+                </div>
+            </div>
+
+            <!-- 9: Java Training IITB -->
+            <div class="certificate-card">
+                <div class="certificate-icon"><i class="fa-brands fa-java"></i></div>
+                <div class="certificate-info">
+                    <h3>Java Training IITB</h3>
+                    <button class="cert-btn" onclick="openModal(this)" 
+                        data-title="Java Training (IIT Bombay)" data-img="images/certificate/9Java.png"
+                        data-desc="Mastered OOP concepts and logical thinking.">View Details</button>
+                </div>
+            </div>
+
+            <!-- 10: Tata Crucible Quiz -->
+            <div class="certificate-card">
+                <div class="certificate-icon"><i class="fa-solid fa-brain"></i></div>
+                <div class="certificate-info">
+                    <h3>Tata Crucible Quiz</h3>
+                    <button class="cert-btn" onclick="openModal(this)" 
+                        data-title="Tata Crucible Campus Quiz 2025" data-img="images/certificate/10Tata.png"
+                        data-desc="Participated in India's prestigious business quiz.">View Details</button>
+                </div>
+            </div>
+
+            <!-- 11: IBM RAG Basics -->
+            <div class="certificate-card">
+                <div class="certificate-icon"><i class="fa-solid fa-microchip"></i></div>
+                <div class="certificate-info">
+                    <h3>IBM RAG Basics</h3>
+                    <button class="cert-btn" onclick="openModal(this)" 
+                        data-title="IBM RAG Basics" data-img="images/certificate/11IBM_RAG.png"
+                        data-desc="Learned fundamentals of Retrieval-Augmented Generation.">View Details</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Link to your external JS -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Deepak Singh | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" href="images/Profile.jpeg">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+
+<body>
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<header class="nav">
+    <div class="logo">
+        Deepak <span>Singh</span>
+    </div>
+
+    <nav class="nav-links">
+        <a href="#home" class="nav-link">
+            <i class="fa-solid fa-house"></i> Home
+        </a>
+
+        <a href="#about" class="nav-link">
+            <i class="fa-solid fa-user"></i> About
+        </a>
+
+        <a href="#education" class="nav-link">
+            <i class="fa-solid fa-graduation-cap"></i> Education
+        </a>        
+
+        <a href="#skills" class="nav-link">
+            <i class="fa-solid fa-code"></i> Skills
+        </a>
+
+        <a href="#projects" class="nav-link">
+            <i class="fa-solid fa-laptop-code"></i> Projects
+        </a>
+
+        <!-- 🔥 Dropdown Start -->
+        <div class="dropdown">
+            <a href="#" class="nav-link">
+                <i class="fa-solid fa-bars"></i> More <i class="fa-solid fa-caret-down"></i>
+            </a>
+
+            <div class="dropdown-content">
+                <!-- Fix: ID match karne ke liye #reports (plural) kiya gaya hai -->
+                <a href="#reports">
+                    <i class="fa-solid fa-file-shield"></i> Report
+                </a>
+
+                <a href="#certificates">
+                    <i class="fa-solid fa-award"></i> Certificates
+                </a>
+            </div>
+        </div>
+        <!-- 🔥 Dropdown End -->
+
+        <a href="#contact" class="nav-link">
+            <i class="fa-solid fa-envelope"></i> Contact
+        </a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+
+        <h4>Hi, I'm</h4>
+        <h1>Deepak Singh</h1>
+
+        <!-- Typing Line -->
+        <h2 id="typing-line"></h2>
+        
+        <div class="hero-description">
+            <p>I am passionate about cybersecurity with a strong interest in web application security and vulnerability testing.</p>
+            <p>I enjoy identifying security vulnerabilities in web applications and understanding how systems can be attacked and protected. My focus area is VAPT.</p>
+            <p>Seeking a cybersecurity internship or entry-level role where I can apply my knowledge and gain hands-on experience.</p>
+        </div>
+        
+        <div class="hero-buttons">
+            <a href="#projects" class="btn primary">View Projects</a>
+            <a href="#contact" class="btn ghost">Contact Me</a>
+        </div>
+
+        <div class="social-icons">
+            <a href="https://www.linkedin.com" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com" target="_blank"><i class="fa-brands fa-github"></i></a>
+            <a href="https://tryhackme.com" target="_blank"><i class="fa-solid fa-terminal"></i></a>
+            <a href="resume.pdf" download><i class="fa-solid fa-file-arrow-down"></i></a>
+            <a href="mailto:ddeepakkumar847105@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+    </div>
+
+    <div class="hero-side">
+        <div class="profile-container">
+            <div class="profile-img">
+                <img src="images/image/Profile.jpeg" alt="Deepak Singh">
+            </div>
+            <!-- Subtle glow ring (background color same rahega) -->
+            <div class="glow-ring"></div>
+        </div>
+    </div>
+</section>
+
+                            <!-- ABOUT -->
+<section id="about" class="about-section">
+    <div class="about-container">
+
+        <div class="about-text">
+            <h2>About Me</h2>
+
+            <p>
+                I am an MCA Cybersecurity student with a strong interest in Web Application 
+                Security and Vulnerability Assessment. My academic background and practical 
+                learning approach have helped me build a solid foundation in identifying 
+                and understanding modern security threats.
+            </p>
+
+            <p style="margin-top:15px;">
+                I regularly perform penetration testing in controlled lab environments, 
+                analyze real-world web vulnerabilities such as XSS and SQL Injection, 
+                and practice secure coding techniques to strengthen application security. 
+                I also explore network monitoring, basic incident response, and digital 
+                forensics concepts to improve my defensive skills.
+            </p>
+
+            <p style="margin-top:15px;">
+                My core interests include VAPT, digital forensics, and security research. 
+                I enjoy solving security challenges, building home lab environments, 
+                and continuously improving my technical knowledge through hands-on practice.
+            </p>
+
+            <p style="margin-top:15px;">
+                I am seeking internship and entry-level cybersecurity opportunities where 
+                I can apply my technical skills, contribute to organizational security, 
+                and grow into a skilled cybersecurity professional.
+            </p>
+
+        </div>
+
+        <div class="about-image">
+            <img src="images/image/About.png" alt="About_Me">
+        </div>
+
+    </div>
+</section>
+
+                            <!-- Education Section -->
+<section id="education" class="education">
+    <div class="education-wrapper">
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="education-container">
+
+            <!-- MCA Card -->
+            <div class="edu-card">
+                <div class="edu-content">
+                    <h3>Master of Computer Applications (MCA)</h3>
+                    <span class="edu-year">2025 - Present</span>
+                    <p>Currently pursuing MCA with specialization in Cyber Security and Digital Forensics.</p>
+
+                    <button class="edu-btn" onclick="openModal(this)" 
+                        data-title="MCA - Cyber Security & Digital Forensics" 
+                        data-desc="Currently pursuing Master of Computer Applications (MCA) from Parul University, Vadodara, since 2025. My specialization is in Cyber Security and Digital Forensics, focusing on areas such as Vulnerability Assessment and Penetration Testing (VAPT), Network Security, and Digital Forensics through practical labs and real-world security scenarios.">
+                        View Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- BCA Card -->
+            <div class="edu-card">
+                <div class="edu-content">
+                    <h3>BCA (Bachelor of Computer Applications - Computer Science)</h3>
+                    <span class="edu-year">2022 - 2025</span>
+                    <p>Completed BCA in Computer Science with a focus on programming, web technologies, and cybersecurity fundamentals.</p>
+
+                    <button class="edu-btn" onclick="openModal(this)" 
+                        data-title="BCA - Computer Science" 
+                        data-desc="Completed Bachelor of Computer Applications (BCA) in Computer Science from The Little Flower Polytechnic, Andheri, Mumbai, affiliated with Tilak Maharashtra Vidyapeeth University, Pune, in 2025. Graduated with 7.55 CGPA and an A+ grade without any backlogs. During the program, I developed strong foundational knowledge in programming, web technologies, and cybersecurity concepts.">
+                        View Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- 12th Card -->
+            <div class="edu-card">
+                <div class="edu-content">
+                    <h3>12th (Higher Secondary)</h3>
+                    <span class="edu-year">2020 - 2022</span>
+                    <p>Completed Higher Secondary Education in the Commerce stream.</p>
+
+                    <button class="edu-btn" onclick="openModal(this)" 
+                        data-title="12th Standard - Higher Secondary Education (Commerce)" 
+                        data-desc="Completed 12th Standard in the Commerce stream from Sahyadri Shikshan Seva Mandal's Sr. College, Mumbai, Maharashtra – 401208 in 2022 with 47%. During this time, I continued developing my interest in technology and cybersecurity while completing my higher secondary education.">
+                        View Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- 10th Card -->
+            <div class="edu-card">
+                <div class="edu-content">
+                    <h3>10th (Secondary School)</h3>
+                    <span class="edu-year">2019 - 2020</span>
+                    <p>Completed secondary education and developed an early interest in Cyber Security and Information Technology.</p>
+
+                    <button class="edu-btn" onclick="openModal(this)" 
+                        data-title="10th Standard - Secondary Education" 
+                        data-desc="Completed 10th Standard from High School Shivajinagar, Samastipur, Bihar – 848117 in 2020 with 53%. This period marked the beginning of my interest in Cyber Security and information technology, which later motivated me to pursue learning and skill development in the cybersecurity field.">
+                        View Details
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+                            <!-- TECHNICAL SKILLS -->
+<section id="skills" class="section">
+    <h2>Technical Skills</h2>
+
+    <div class="skills-grid">
+
+                    <!-- 1️⃣ Web Application Security -->
+        <div class="skill-card">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Web Application Security</h3>
+            <ul>
+                <li>XSS & SQL Injection</li>
+                <li>Authentication Testing</li>
+                <li>Session Management</li>
+                <li>Access Control Testing</li>
+            </ul>
+            <div class="progress">
+                <div class="progress-bar" data-width="85%"></div>
+            </div>
+        </div>
+
+                    <!-- 2️⃣ Vulnerability Assessment -->
+        <div class="skill-card">
+            <i class="fa-solid fa-bug"></i>
+            <h3>Vulnerability Assessment</h3>
+            <ul>
+                <li>Burp Suite</li>
+                <li>Nmap Scanning</li>
+                <li>Recon Techniques</li>
+                <li>Basic Exploit Testing</li>
+            </ul>
+            <div class="progress">
+                <div class="progress-bar" data-width="80%"></div>
+            </div>
+        </div>
+
+                    <!-- 3️⃣ Security Tools -->
+        <div class="skill-card">
+            <i class="fa-solid fa-toolbox"></i>
+            <h3>Security Tools</h3>
+            <ul>
+                <li>Burp Suite</li>
+                <li>Nmap</li>
+                <li>Wireshark</li>
+                <li>Metasploit (Basic)</li>
+            </ul>
+            <div class="progress">
+                <div class="progress-bar" data-width="75%"></div>
+            </div>
+        </div>
+
+                    <!-- 4️⃣ Networking Fundamentals -->
+        <div class="skill-card">
+            <i class="fa-solid fa-network-wired"></i>
+            <h3>Networking Fundamentals</h3>
+            <ul>
+                <li>TCP/IP</li>
+                <li>Ports & Protocols</li>
+                <li>Packet Analysis</li>
+                <li>Wireshark</li>
+            </ul>
+            <div class="progress">
+                <div class="progress-bar" data-width="72%"></div>
+            </div>
+        </div>
+
+                    <!-- 5️⃣ Linux & Bash -->
+        <div class="skill-card">
+            <i class="fa-brands fa-linux"></i>
+            <h3>Linux & Bash</h3>
+            <ul>
+                <li>Kali Linux</li>
+                <li>Command Line</li>
+                <li>Shell Scripting Basics</li>
+                <li>File Permissions</li>
+            </ul>
+            <div class="progress">
+                <div class="progress-bar" data-width="75%"></div>
+            </div>
+        </div>
+
+                    <!-- 6️⃣ Digital Forensics -->
+        <div class="skill-card">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <h3>Digital Forensics</h3>
+            <ul>
+                <li>Log Analysis</li>
+                <li>Incident Response Basics</li>
+                <li>Evidence Handling</li>
+                <li>Forensic Concepts</li>
+            </ul>
+            <div class="progress">
+                <div class="progress-bar" data-width="68%"></div>
+            </div>
+        </div>
+
+                    <!-- 7️⃣ Version Control -->
+        <div class="skill-card">
+            <i class="fa-brands fa-git-alt"></i>
+            <h3>Version Control</h3>
+            <ul>
+                <li>Git Basics</li>
+                <li>GitHub Repository Management</li>
+                <li>Branch Management</li>
+                <li>Project Documentation</li>
+            </ul>
+            <div class="progress">
+                <div class="progress-bar" data-width="78%"></div>
+            </div>
+        </div>
+
+                    <!-- 8️⃣ Secure Web Development (AI-Assisted) -->
+        <div class="skill-card">
+            <i class="fa-solid fa-code"></i>
+            <h3>Secure Web Development (AI-Assisted)</h3>
+            <ul>
+                <li>HTML & CSS</li>
+                <li>JavaScript Basics</li>
+                <li>Python Basics</li>
+                <li>Secure Coding Practices</li>
+            </ul>
+            <div class="progress">
+                <div class="progress-bar" data-width="65%"></div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+                            <!-- PROJECTS -->
+<section id="projects" class="section">
+    <h2 class="section-title">Projects</h2>
+    
+    <div class="projects-container">
+        
+        <!-- Project 1: SQLi Scanner -->
+        <div class="project-card">
+            <img src="images/image/About.png" alt="Project 1" class="project-image">
+            <div class="project-info">
+                <h3>VulnScanner</h3>
+                <p>SQLi & XSS Detection Tool</p>
+                <div class="btn-group">
+                    <a href="#" class="project-link">View Project</a>
+                    <button class="desc-btn" onclick="openModal(this)" 
+                        data-title="SQLi Scanner" 
+                        data-desc="Python based tool for automated web security auditing.">
+                        Read Info
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 2: Clipboard Monitor -->
+        <div class="project-card">
+            <img src="images/image/About.png" alt="Project 2" class="project-image">
+            <div class="project-info">
+                <h3>ClipMonitor</h3>
+                <p>Remote Clipboard Logging</p>
+                <div class="btn-group">
+                    <a href="#" class="project-link">View Project</a>
+                    <button class="desc-btn" onclick="openModal(this)" 
+                        data-title="ClipMonitor" 
+                        data-desc="Monitoring tool for tracking clipboard data across machines.">
+                        Read Info
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+            <img src="images/image/About.png" alt="Project 3" class="project-image">
+            <div class="project-info">
+                <h3>Project 3</h3>
+                <p>Short Summary of Project 3</p>
+                <div class="btn-group">
+                    <a href="#" class="project-link">View Project</a>
+                    <button class="desc-btn" onclick="openModal(this)" data-title="Project 3" data-desc="Details here...">Read Info</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card">
+            <img src="images/image/About.png" alt="Project 4" class="project-image">
+            <div class="project-info">
+                <h3>Project 4</h3>
+                <p>Short Summary of Project 4</p>
+                <div class="btn-group">
+                    <a href="#" class="project-link">View Project</a>
+                    <button class="desc-btn" onclick="openModal(this)" data-title="Project 4" data-desc="Details here...">Read Info</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card">
+            <img src="images/image/About.png" alt="Project 5" class="project-image">
+            <div class="project-info">
+                <h3>Project 5</h3>
+                <p>Short Summary of Project 5</p>
+                <div class="btn-group">
+                    <a href="#" class="project-link">View Project</a>
+                    <button class="desc-btn" onclick="openModal(this)" data-title="Project 5" data-desc="Details here...">Read Info</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-card">
+            <img src="images/image/About.png" alt="Project 6" class="project-image">
+            <div class="project-info">
+                <h3>Project 6</h3>
+                <p>Short Summary of Project 6</p>
+                <div class="btn-group">
+                    <a href="#" class="project-link">View Project</a>
+                    <button class="desc-btn" onclick="openModal(this)" data-title="Project 6" data-desc="Details here...">Read Info</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 7 -->
+        <div class="project-card">
+            <img src="images/image/About.png" alt="Project 7" class="project-image">
+            <div class="project-info">
+                <h3>Project 7</h3>
+                <p>Short Summary of Project 7</p>
+                <div class="btn-group">
+                    <a href="#" class="project-link">View Project</a>
+                    <button class="desc-btn" onclick="openModal(this)" data-title="Project 7" data-desc="Details here...">Read Info</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Project 8 -->
+        <div class="project-card">
+            <img src="images/image/About.png" alt="Project 8" class="project-image">
+            <div class="project-info">
+                <h3>Project 8</h3>
+                <p>Short Summary of Project 8</p>
+                <div class="btn-group">
+                    <a href="#" class="project-link">View Project</a>
+                    <button class="desc-btn" onclick="openModal(this)" data-title="Project 8" data-desc="Details here...">Read Info</button>
+                </div>
+            </div>
+        </div>
+    </div> 
+
+    <!-- View All Button -->
+    <div class="view-all-wrapper">
+        <a href="projects.html" class="view-all-btn">SEE MORE</a>
+    </div>
+</section>
+
+                            <!-- REPORT -->
+<section id="reports" class="section certificates-section">
+    <h2 class="section-title">🔐 Security Analysis Reports</h2>
+
+    <div class="report-container">
+        <!-- 1: Summary -->
+        <div class="certificate-card">
+            <div class="certificate-icon"><i class="fa-solid fa-file-contract"></i></div>
+            <div class="certificate-info">
+                <h3>Executive Summary</h3>
+                <p>Overall security posture and risk assessment summary.</p>
+                <button class="cert-btn" onclick="openModal(this)" data-title="Summary" data-img="img1.png" data-desc="Detailed risk analysis.">Read Report</button>
+            </div>
+        </div>
+
+        <!-- 2: Tools -->
+        <div class="certificate-card">
+            <div class="certificate-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+            <div class="certificate-info">
+                <h3>Tools Used</h3>
+                <p>Analysis using Wireshark, Nmap, and Snort.</p>
+                <button class="cert-btn" onclick="openModal(this)" data-title="Tools" data-img="img2.png" data-desc="Technical tools used.">Read Report</button>
+            </div>
+        </div>
+
+        <!-- 3: Network Scan -->
+        <div class="certificate-card">
+            <div class="certificate-icon"><i class="fa-solid fa-network-wired"></i></div>
+            <div class="certificate-info">
+                <h3>Network Scan</h3>
+                <p>Internal network vulnerability assessment results.</p>
+                <button class="cert-btn" onclick="openModal(this)" data-title="Network" data-img="img3.png" data-desc="Vulnerability scan.">Read Report</button>
+            </div>
+        </div>
+
+        <!-- 4: Web Security -->
+        <div class="certificate-card">
+            <div class="certificate-icon"><i class="fa-solid fa-globe"></i></div>
+            <div class="certificate-info">
+                <h3>Web Security</h3>
+                <p>Testing for SQLi, XSS, and Broken Auth.</p>
+                <button class="cert-btn" onclick="openModal(this)" data-title="Web" data-img="img4.png" data-desc="Web pentesting.">Read Report</button>
+            </div>
+        </div>
+
+        <!-- 5: Findings -->
+        <div class="certificate-card">
+            <div class="certificate-icon"><i class="fa-solid fa-bug"></i></div>
+            <div class="certificate-info">
+                <h3>Key Findings</h3>
+                <p>Critical vulnerabilities detected during audit.</p>
+                <button class="cert-btn" onclick="openModal(this)" data-title="Findings" data-img="img5.png" data-desc="Critical bugs.">Read Report</button>
+            </div>
+        </div>
+
+        <!-- 6: Cloud Audit -->
+        <div class="certificate-card">
+            <div class="certificate-icon"><i class="fa-solid fa-server"></i></div>
+            <div class="certificate-info">
+                <h3>Cloud Audit</h3>
+                <p>Security check for AWS/Azure environments.</p>
+                <button class="cert-btn" onclick="openModal(this)" data-title="Cloud Security Audit" data-img="img6.png" data-desc="AWS/Azure security misconfigurations and IAM roles audit.">Read Report</button>
+            </div>
+        </div>
+
+
+        <!-- 7: Compliance -->
+        <div class="certificate-card">
+            <div class="certificate-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+            <div class="certificate-info">
+                <h3>Compliance</h3>
+                <p>ISO 27001 and GDPR checklist review.</p>
+                <button class="cert-btn" onclick="openModal(this)" data-title="Compliance" data-img="img7.png" data-desc="Regulatory checks.">Read Report</button>
+            </div>
+        </div>
+
+        <!-- 8: Recommendations -->
+        <div class="certificate-card">
+            <div class="certificate-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="certificate-info">
+                <h3>Recommendations</h3>
+                <p>Mitigation steps for all found loopholes.</p>
+                <button class="cert-btn" onclick="openModal(this)" data-title="Remediation" data-img="img8.png" data-desc="Fixing guide.">Read Report</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- View More Reports Button -->
+    <div class="view-more-container">
+        <a href="reports.html" class="main-toggle-btn">SEE MORE</a>
+    </div>
+</section>
+
+                            <!-- Certificates -->
+<section id="certificates" class="section certificates-section">
+    <h2 class="section-title">Certificates</h2>
+    
+    <div id="certificates-grid" class="certificates-container">
+
+        <!-- 1: CCSC -->
+        <div class="certificate-card">
+            <div class="certificate-icon"><i class="fa-solid fa-award"></i></div>
+            <div class="certificate-info">
+                <h3>CCSC Certificate</h3>
+                <button class="cert-btn" onclick="openModal(this)" 
+                    data-title="Cybersecurity Career Starter Certification"
+                    data-img="images/certificate/1Cybersecurity Career Starter Certification (CCSC).png"
+                    data-platform="Hack & Fix Academy"
+                    data-desc="Mastered cybersecurity fundamentals and essential defense strategies.">
+                    View Details
+                </button>
+            </div>
+        </div>
+
+        <!-- 2: Endpoint Security -->
+        <div class="certificate-card">
+            <div class="certificate-icon"><i class="fa-solid fa-award"></i></div>
+            <div class="certificate-info">
+                <h3>Endpoint Security</h3>
+                <button class="cert-btn" onclick="openModal(this)" 
+                    data-title="Endpoint Security" data-img="images/certificate/2Endpoint_Security.png"
+                    data-platform="Cisco / NetAcad"
+                    data-desc="Learned to protect network endpoints and secure devices.">
+                    View Details
+                </button>
+            </div>
+        </div>
+
+        <!-- 3: Parul Hackathon -->
+        <div class="certificate-card">
+            <div class="certificate-icon"><i class="fa-solid fa-award"></i></div>
+            <div class="certificate-info">
+                <h3>Parul Hackathon</h3>
+                <button class="cert-btn" onclick="openModal(this)" 
+                    data-title="Hackathon Participation" data-img="images/certificate/3Hackathon.png"
+                    data-platform="Parul University"
+                    data-desc="Developed innovative solutions under pressure.">
+                    View Details
+                </button>
+            </div>
+        </div>
+
+        <!-- 4: TryHackMe -->
+        <div class="certificate-card">
+            <div class="certificate-icon"><i class="fa-solid fa-award"></i></div>
+            <div class="certificate-info">
+                <h3>TryHackMe</h3>
+                <button class="cert-btn" onclick="openModal(this)" 
+                    data-title="TryHackMe Learning Path" data-img="images/certificate/4TryHackMe.png"
+                    data-platform="TryHackMe"
+                    data-desc="Completed labs on web hacking and network security.">
+                    View Details
+                </button>
+            </div>
+        </div>
+
+        <!-- 5: Ethical Hacking -->
+        <div class="certificate-card">
+            <div class="certificate-icon"><i class="fa-solid fa-award"></i></div>
+            <div class="certificate-info">
+                <h3>Ethical Hacking</h3>
+                <button class="cert-btn" onclick="openModal(this)" 
+                    data-title="Ethical Hacking Essentials" data-img="images/certificate/5Ethical_Hacking.png"
+                    data-platform="Simplilearn"
+                    data-desc="Mastered core phases of ethical hacking.">
+                    View Details
+                </button>
+            </div>
+        </div>
+
+        <!-- 6: NMAP Mastery -->
+        <div class="certificate-card">
+            <div class="certificate-icon"><i class="fa-solid fa-award"></i></div>
+            <div class="certificate-info">
+                <h3>NMAP Mastery</h3>
+                <button class="cert-btn" onclick="openModal(this)" 
+                    data-title="NMAP Mastery" data-img="images/certificate/6NMAP Mastery.png"
+                    data-platform="Udemy"
+                    data-desc="Specialized in network discovery using Nmap.">
+                    View Details
+                </button>
+            </div>
+        </div>
+
+        <!-- 7: Web Security -->
+        <div class="certificate-card">
+            <div class="certificate-icon"><i class="fa-solid fa-award"></i></div>
+            <div class="certificate-info">
+                <h3>Web Security</h3>
+                <button class="cert-btn" onclick="openModal(this)" 
+                    data-title="Web Hacking for Beginners" data-img="images/certificate/7Web_Hacking.jpeg"
+                    data-platform="Cyber Academy"
+                    data-desc="Explored SQL Injection and XSS vulnerabilities.">
+                    View Details
+                </button>
+            </div>
+        </div>
+
+        <!-- 8: Web Pentesting -->
+        <div class="certificate-card">
+            <div class="certificate-icon"><i class="fa-solid fa-award"></i></div>
+            <div class="certificate-info">
+                <h3>Web Pentesting</h3>
+                <button class="cert-btn" onclick="openModal(this)" 
+                    data-title="Web Hack for Ethical Hacking" data-img="images/certificate/8WebHack.jpeg"
+                    data-platform="Ethical Hub"
+                    data-desc="Focused on advanced penetration testing methodologies.">
+                    View Details
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- 🔥 View All Button Linked to New Page -->
+    <div class="view-more-container" style="text-align: center; margin-top: 40px;">
+        <a href="certificates.html" class="main-toggle-btn" style="text-decoration: none; display: inline-block;">
+            SEE MORE <i class="fa-solid fa-arrow-right-long" style="margin-left: 10px;"></i>
+        </a>
+    </div>
+</section>
+
+
+                            <!-- CONTACT SECTION -->
+<section id="contact" class="contact-section">
+    <div class="container">
+        
+        <!-- 🎯 Top Section Header (Added as per your request) -->
+        <div class="contact-header">
+            <h2 class="section-title">Contact <span>Me</span></h2>
+        </div>
+
+        <div class="contact-grid">
+            <!-- 1. Left Side: 4 Info Cards (Classes matched with your CSS) -->
+            <div class="contact-info">
+                <!-- Card 1: Email -->
+                <div class="info-card">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <span>Email Me</span>
+                        <p>ddeepakkumar847105@gmail.com</p>
+                    </div>
+                </div>
+                <!-- Card 2: Location -->
+                <div class="info-card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <span>Location</span>
+                        <p>Mumbai, India</p>
+                    </div>
+                </div>
+                <!-- Card 3: Focus Area -->
+                <div class="info-card">
+                    <i class="fa-solid fa-user-shield"></i>
+                    <div>
+                        <span>Focus Area</span>
+                        <p>Web Security & VAPT</p>
+                    </div>
+                </div>
+                <!-- Card 4: Availability -->
+                <div class="info-card">
+                    <i class="fa-solid fa-clock"></i>
+                    <div>
+                        <span>Availability</span>
+                        <p>Freelance & Full-time</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Right Side: Form Wrapper (Matched with your CSS classes) -->
+            <div class="form-wrapper">
+                <form id="professional-wa-form">
+                    <div class="input-group">
+                        <input type="text" id="user-name" placeholder="Your Name" required>
+                        <input type="email" id="user-email" placeholder="Your Email" required>
+                    </div>
+                    <input type="text" id="user-subject" placeholder="Subject" required>
+                    <textarea id="user-message" placeholder="How can I help you today?" required></textarea>
+                    
+                    <button type="submit" class="neon-btn">
+                        <span>Send via WhatsApp</span>
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+                            <!-- FOOTER -->
+<footer class="footer">
+    
+    <div class="footer-container">
+
+        <div class="footer-logo">
+            <h2>Deepak <span>Singh</span></h2>
+            <p>Aspiring Cyber Security Professional</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#reports">Report</a> 
+            <a href="#projects">Projects</a>
+            <a href="#certificates">Certificates</a>
+        </div>
+
+        <div class="footer-copy">
+            <p>© 2026 Deepak Singh. All Rights Reserved.</p>
+            <p>Built with Passion & Security</p>
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
